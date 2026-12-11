@@ -1,7 +1,7 @@
 {
   "format": "vanhanh-pack-index",
   "format_version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "store": {
     "name": "Kho cài đặt Vanhanh",
     "url": "https://github.com/lequydailb-dotcom/vanhanh-store"
@@ -3686,7 +3686,7 @@
         "vi": "Skill chính chủ của Vercel: thực hành tốt nhất cho React và Next.js, React Native, hiệu ứng chuyển trang, nguyên tắc thiết kế giao diện web, viết nội dung rõ ràng, và triển khai lên Vercel.",
         "en": "Vercel's official skills: React and Next.js best practices, React Native, view transitions, web interface design guidelines, clear writing, and deploying to Vercel."
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "Vercel",
         "url": "https://github.com/vercel-labs/agent-skills"
@@ -3698,15 +3698,15 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-11-21",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/lequydailb-dotcom/vanhanh-store/tree/main/packs/vanhanh.vercel-skills",
       "source": "https://github.com/vercel-labs/agent-skills",
       "license": "MIT",
       "upstream": {
         "repo": "vercel-labs/agent-skills",
         "ref": "main",
-        "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-        "synced": "2026-11-21"
+        "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -3722,9 +3722,9 @@
         ]
       },
       "download": {
-        "url": "dist/vanhanh-vercel-skills-1.0.1.zip",
-        "sha256": "c89879bb8483ed1d2e4ffaa24fe0ce794ee2359df78a6510ba12408ef3a4dd60",
-        "size": 558718
+        "url": "dist/vanhanh-vercel-skills-1.0.2.zip",
+        "sha256": "4d57a77dc99cc3bdb49448ea9da7fbd1a51638a175c98cb9bd86dedaf6683138",
+        "size": 558773
       }
     },
     {
