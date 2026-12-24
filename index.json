@@ -1,7 +1,7 @@
 {
   "format": "vanhanh-pack-index",
   "format_version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "store": {
     "name": "Kho cài đặt Vanhanh",
     "url": "https://github.com/lequydailb-dotcom/vanhanh-store"
@@ -3950,7 +3950,7 @@
         "vi": "Trọn bộ agency-agents, hơn 280 agent chuyên gia theo 18 nhóm: lập trình, thiết kế, marketing, quảng cáo, bán hàng, tài chính, bảo mật, làm game, bản đồ GIS, chuyên gia ngành. Mỗi agent có tính cách, quy trình và đầu ra rõ ràng. Muốn cài lẻ từng agent thì tìm ở tab Agent.",
         "en": "The full agency-agents set, 280+ expert agents in 18 divisions: engineering, design, marketing, paid media, sales, finance, security, game development, GIS, industry specialists. Each has a personality, process and clear deliverables. To install one at a time, see the Agents tab."
       },
-      "version": "1.0.4",
+      "version": "1.0.5",
       "author": {
         "name": "msitarzewski",
         "url": "https://github.com/msitarzewski/agency-agents"
@@ -3962,15 +3962,15 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "homepage": "https://github.com/lequydailb-dotcom/vanhanh-store/tree/main/packs/vanhanh.agency-agents",
       "source": "https://github.com/msitarzewski/agency-agents",
       "license": "MIT",
       "upstream": {
         "repo": "msitarzewski/agency-agents",
         "ref": "main",
-        "commit": "b279797b8f4427a466657b6e051cc329c1374a5b",
-        "synced": "2026-12-22"
+        "commit": "20fd2f1b9838dca07b0946d2665d101e43c1a465",
+        "synced": "2026-12-24"
       },
       "provides": {
         "agents": [
@@ -4261,9 +4261,9 @@
         ]
       },
       "download": {
-        "url": "dist/vanhanh-agency-agents-1.0.4.zip",
-        "sha256": "23ab4250f66ec562417191515a0d20c173c7c3d4a7c1a6c0e3dbdf1ad5277b76",
-        "size": 1774690
+        "url": "dist/vanhanh-agency-agents-1.0.5.zip",
+        "sha256": "b5b2a96c8b3e3c1211df007b2c20e1a98d39baea3d086dbe765469e453b6271c",
+        "size": 1774734
       }
     },
     {
@@ -9776,7 +9776,7 @@
         "vi": "Hạ tầng tối ưu cho công cụ AI: llms.txt, robots.txt hiểu AI, nội dung tính theo token, Markdown có cấu trúc, tệp khám phá để AI tìm, đọc và hành động trên site.",
         "en": "Expert in AI Engine Optimization infrastructure - implements llms.txt, AI-aware robots.txt, token-budgeted content, structured Markdown availability, and agent discovery files so AI crawlers, citation engines, and browsing agents can find, parse, and act on your site"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "msitarzewski",
         "url": "https://github.com/msitarzewski/agency-agents"
@@ -9788,7 +9788,7 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-10-29",
+      "updated": "2026-12-24",
       "homepage": "https://github.com/lequydailb-dotcom/vanhanh-store/tree/main/packs/vanhanh.agency.marketing-aeo-foundations",
       "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-aeo-foundations.md",
       "license": "MIT",
@@ -9799,9 +9799,9 @@
         ]
       },
       "download": {
-        "url": "dist/vanhanh-agency-marketing-aeo-foundations-1.0.0.zip",
-        "sha256": "bec6d93e0ec0ff56722fc979be4066f3cd1b180e1c8ce29dad9906cc5608fe3c",
-        "size": 8413
+        "url": "dist/vanhanh-agency-marketing-aeo-foundations-1.0.1.zip",
+        "sha256": "05b062e94d15226010c0c86809a705048860311bd209984d8d117eb258a03720",
+        "size": 8445
       }
     },
     {
