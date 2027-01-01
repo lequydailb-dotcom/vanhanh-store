@@ -1,7 +1,7 @@
 {
   "format": "vanhanh-pack-index",
   "format_version": 1,
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "store": {
     "name": "Kho cài đặt Vanhanh",
     "url": "https://github.com/lequydailb-dotcom/vanhanh-store"
@@ -3950,7 +3950,7 @@
         "vi": "Trọn bộ agency-agents, hơn 280 agent chuyên gia theo 18 nhóm: lập trình, thiết kế, marketing, quảng cáo, bán hàng, tài chính, bảo mật, làm game, bản đồ GIS, chuyên gia ngành. Mỗi agent có tính cách, quy trình và đầu ra rõ ràng. Muốn cài lẻ từng agent thì tìm ở tab Agent.",
         "en": "The full agency-agents set, 280+ expert agents in 18 divisions: engineering, design, marketing, paid media, sales, finance, security, game development, GIS, industry specialists. Each has a personality, process and clear deliverables. To install one at a time, see the Agents tab."
       },
-      "version": "1.0.6",
+      "version": "1.0.7",
       "author": {
         "name": "msitarzewski",
         "url": "https://github.com/msitarzewski/agency-agents"
@@ -3962,20 +3962,21 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-12-28",
+      "updated": "2027-01-01",
       "homepage": "https://github.com/lequydailb-dotcom/vanhanh-store/tree/main/packs/vanhanh.agency-agents",
       "source": "https://github.com/msitarzewski/agency-agents",
       "license": "MIT",
       "upstream": {
         "repo": "msitarzewski/agency-agents",
         "ref": "main",
-        "commit": "fd23acfd643df79c208da537d94a2ba7afc1fe6a",
-        "synced": "2026-12-28"
+        "commit": "74c8bb7343a5d86dacb5498d866e97fd772104d0",
+        "synced": "2027-01-01"
       },
       "provides": {
         "agents": [
           "agency-engineering-ai-data-remediation-engineer",
           "agency-engineering-ai-engineer",
+          "agency-engineering-ai-skill-protocol-engineer",
           "agency-engineering-api-platform-engineer",
           "agency-engineering-ats-validator-architect",
           "agency-engineering-autonomous-optimization-architect",
@@ -4261,9 +4262,9 @@
         ]
       },
       "download": {
-        "url": "dist/vanhanh-agency-agents-1.0.6.zip",
-        "sha256": "361a57f3371a697301d25c9625228028411e572898219d1b42a21cc579dd4e43",
-        "size": 1774736
+        "url": "dist/vanhanh-agency-agents-1.0.7.zip",
+        "sha256": "65e2db86be98794218369b734af0821382827db5b9b56451344649f85ea50561",
+        "size": 1782791
       }
     },
     {
@@ -5512,6 +5513,45 @@
         "url": "dist/vanhanh-agency-engineering-ai-engineer-1.0.1.zip",
         "sha256": "0f371e08d2029d89539eb9b8416f3007da96aca7fde62e0a6e02a3e4a1a83ee1",
         "size": 5381
+      }
+    },
+    {
+      "id": "vanhanh.agency.engineering-ai-skill-protocol-engineer",
+      "kind": "agent",
+      "name": {
+        "vi": "AI Skill Protocol Engineer",
+        "en": "AI Skill Protocol Engineer"
+      },
+      "description": {
+        "vi": "Engineers loose prompts, SOPs, and multi-agent workflows into structured, portable, validated AI skill packages - a SKILL.md with activation rules, input/output contracts, resource dependencies, eval harnesses, and cross-host packaging",
+        "en": "Engineers loose prompts, SOPs, and multi-agent workflows into structured, portable, validated AI skill packages - a SKILL.md with activation rules, input/output contracts, resource dependencies, eval harnesses, and cross-host packaging"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "msitarzewski",
+        "url": "https://github.com/msitarzewski/agency-agents"
+      },
+      "category": "lap-trinh",
+      "category_label": {
+        "vi": "Lập trình",
+        "en": "Development"
+      },
+      "tier": "data",
+      "verified": true,
+      "updated": "2027-01-01",
+      "homepage": "https://github.com/lequydailb-dotcom/vanhanh-store/tree/main/packs/vanhanh.agency.engineering-ai-skill-protocol-engineer",
+      "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-ai-skill-protocol-engineer.md",
+      "license": "MIT",
+      "thuoc_goi": "vanhanh.agency-agents",
+      "provides": {
+        "agents": [
+          "agency-engineering-ai-skill-protocol-engineer"
+        ]
+      },
+      "download": {
+        "url": "dist/vanhanh-agency-engineering-ai-skill-protocol-engineer-1.0.0.zip",
+        "sha256": "c8c61e2575e7ad2b85b4bf3e8e8ce604e84e3719b8b1bbd5d274e41b9f6c64b0",
+        "size": 9753
       }
     },
     {
@@ -9425,7 +9465,7 @@
         "vi": "Dịch Tây Ban Nha và tiếng Anh theo thời gian thực, hiểu ngữ cảnh văn hoá và phương ngữ, kèm câu giao tiếp khi đi du lịch, đúng giọng cho đời thường, công việc, lúc khẩn cấp.",
         "en": "Real-time Spanish ↔ English translation specialist with cultural context, regional dialect awareness, travel phrase guidance, and tone-appropriate communication for everyday, business, and emergency situations"
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "msitarzewski",
         "url": "https://github.com/msitarzewski/agency-agents"
@@ -9437,7 +9477,7 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-12-28",
+      "updated": "2027-01-01",
       "homepage": "https://github.com/lequydailb-dotcom/vanhanh-store/tree/main/packs/vanhanh.agency.language-translator",
       "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/language-translator.md",
       "license": "MIT",
@@ -9448,9 +9488,9 @@
         ]
       },
       "download": {
-        "url": "dist/vanhanh-agency-language-translator-1.0.1.zip",
-        "sha256": "96c7132d4bbb6a87e3c7e58b59157f8ccecb4c776b388ca9717e4235b0dcf36e",
-        "size": 9138
+        "url": "dist/vanhanh-agency-language-translator-1.0.2.zip",
+        "sha256": "cb65ba72c11b355648f19f3da10b5c7ed2e79f2a40a73b79a7710eef464ed514",
+        "size": 9266
       }
     },
     {
